@@ -539,7 +539,7 @@ function showAbout(){
     <h2>画像について</h2><p>このサイトの生物画像は、体の特徴を伝えるためのAI生成イメージであり、実際に撮影された標本写真ではありません。正確な姿や生態を確認する際は、個別図鑑ページの外部リンクをご覧ください。</p>
     <h2>参考資料</h2><p>掲載情報は以下の公的研究機関・水族館などの公開資料を参照しています。各生物のページにも出典を記載しています。（確認日：2026年12月23日）</p>
     ${creatures.map(c=>`<h3 style="margin-top:18px;color:var(--text)">${c.name}</h3>${sourceList(c.sources)}`).join('')}
-    <h2>制作</h2><p>Webデザイン課題：3125047 永澤 夏歩</p></section>`;
+    <h2>制作</h2><p>Webデザイン課題</p></section>`;
 }
 function showNotFound(){
   main.innerHTML=pageHeading('ページが見つかりません','ホームまたは深海図鑑から、もう一度お探しください。')+`<div class="panel about">${button('#catalog','深海図鑑を開く')}</div>`;
